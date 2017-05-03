@@ -1,0 +1,3 @@
+Welcome to the MaorZTech wiki!
+
+Here I store all my articles for now...
