@@ -25,4 +25,11 @@ The problems with this way is that all of the template is hardcoded (also the fi
 
 Also the [template-driven forms are asynchronous](https://angular.io/docs/ts/latest/guide/reactive-forms.html#!#async-vs-sync) which may complicate development in more advanced scenarios.
 
-I'm sure that you are familiar with this type of technology (as it very similar to AngularJs 1.x), but if not you can read all about it in the official Angular site: [AngularJS -> Guide -> Forms](https://angular.io/docs/ts/latest/guide/forms.html).
+I'm sure that you are familiar with this type of technology (as it very similar to AngularJs 1.x), but if not you can read all about it in the official Angular site: [Angular -> Guide -> Forms](https://angular.io/docs/ts/latest/guide/forms.html).
+
+### Reactive forms
+In this technology we will create our own form object tree with the following classes:
+* *AbstractControl* - This is the parent class for all the Form Control types. It hold all the base properties for every type of the form group.
+* *FormControl* - Is a simple reference for a single field. Holds the value and state of the field.
+* *FormGroup* - Holds a group of **AbstractControl** members and a summery the state of all them.
+* *FormArray* - Holds an array of **AbstractControl** members (indexed from 0 to N) and a summery the state of all them.
