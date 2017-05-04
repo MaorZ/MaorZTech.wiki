@@ -1,4 +1,4 @@
-# Angular 4 - Reactive forms - The journey to totally - dynamic form generator - Part 1
+# Angular 4 - Reactive forms - The journey to totally dynamic form generator - Part 1
 ## Motivation
 In most of our applications (especially in the REST ones), we will need to use forms as our
 main tool (to add/update our data). In most the cases we find ourselves writing a standard
@@ -33,3 +33,40 @@ In this technology we will create our own form object tree with the following cl
 * *FormControl* - Is a simple reference for a single field. Holds the value and state of the field.
 * *FormGroup* - Holds a group of **AbstractControl** members and a summery the state of all them.
 * *FormArray* - Holds an array of **AbstractControl** members (indexed from 0 to N) and a summery the state of all them.
+
+This technology will be our base for starting our Totally Dynamic Form Generator component.
+
+## Let's start coding!
+Part 1 will go through the basics of the Reactive Forms technology.
+
+Lets create our first reactive form:
+A simple form that will return a User type object defined as:
+```typescript
+class User {
+  full_name: String;
+  age: Number;
+}
+```
+
+First lets create our Module file:
+```typescript
+import { BrowserModule } from '@angular/platform-browser';
+import { NgModule } from '@angular/core';
+import { ReactiveFormsModule } from '@angular/forms';  // <-- Here we import the Reactive forms module
+                                                       //     It exports the original FormsModule
+
+import { AppComponent } from './app.componenet';
+
+@NgModule({
+  declarations: [
+    AppComponent
+  ],
+  imports: [
+    BrowserModule,
+    ReactiveFormsModule
+  ],
+  providers: [],
+  bootstrap: [ AppComponent ]
+})
+export class AppModule { }
+```
