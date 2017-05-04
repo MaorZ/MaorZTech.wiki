@@ -49,6 +49,8 @@ class User {
 ```
 
 First lets create our Module file:
+
+*app.module.ts*
 ```typescript
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
@@ -69,4 +71,17 @@ import { AppComponent } from './app.componenet';
   bootstrap: [ AppComponent ]
 })
 export class AppModule { }
+```
+
+Now let's create the AppComponent:
+
+*app.component.ts*
+```typescript
+import { Component } from '@angular/core';
+import { FormControl, FormGroup } from '@angular/forms';
+
+@Component({
+  select: 'app',
+  templateUrl: './app.component.html'
+})
 ```
