@@ -84,4 +84,32 @@ import { FormControl, FormGroup } from '@angular/forms';
   select: 'app',
   templateUrl: './app.component.html'
 })
+export class AppComponent {
+  userForm: FormGroup; // <-- This is our main Form Tree object
+
+  constructor() {
+    userForm = new FormGroup ({
+      full_name: new FormControl(),
+      age: new FormControl()
+    });
+  }
+
+  ...
+}
+```
+
+*app.component.html*
+```html
+<form [formGroup]="userForm" novalidate>
+  <div class="form-group">
+    <label class="center-block">Full Name:
+      <input class="form-control" formControlName="name">
+    </label>
+  </div>
+  <div class="form-group">
+    <label class="center-block">Age:
+      <input class="form-control" formControlName="age">
+    </label>
+  </div>
+</form>
 ```
